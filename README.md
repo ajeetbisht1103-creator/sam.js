@@ -1,3 +1,3 @@
 # sam.js
 A code repo for javascript
-Updated on June 17, 20
+Updated on June 17, 2
